@@ -28,21 +28,21 @@
     color: var(--ink);
     background: #fff;
     font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard", "Noto Sans KR", sans-serif;
-    font-size: 16px;
+    font-size: 14px;
     line-height: 1.8;
     word-break: keep-all;
     overflow-wrap: break-word;
   }
   main { max-width: 820px; margin: 0 auto; padding: 56px 28px 96px; }
-  h1 { font-size: 32px; line-height: 1.35; margin: 0 0 8px; letter-spacing: -0.01em; }
+  h1 { font-size: 28px; line-height: 1.35; margin: 0 0 8px; letter-spacing: -0.01em; }
   .subtitle { color: var(--muted); margin: 0 0 40px; }
   h2 {
-    font-size: 25px; line-height: 1.4; margin: 88px 0 20px; padding-top: 20px;
+    font-size: 22px; line-height: 1.4; margin: 88px 0 20px; padding-top: 20px;
     border-top: 2px solid var(--ink); letter-spacing: -0.01em;
   }
   h2 .num { color: var(--accent); margin-right: 10px; }
-  h3 { font-size: 19px; margin: 44px 0 12px; }
-  h4 { font-size: 16px; margin: 28px 0 8px; }
+  h3 { font-size: 17px; margin: 44px 0 12px; }
+  h4 { font-size: 14px; margin: 28px 0 8px; }
   p { margin: 0 0 16px; }
   a { color: var(--accent); }
   code, pre, kbd { font-family: "SF Mono", Menlo, Consolas, monospace; font-size: 0.88em; }
@@ -52,22 +52,23 @@
     background: var(--code-bg); border: 1px solid var(--line); border-radius: 6px;
     padding: 14px 16px; overflow-x: auto; line-height: 1.6; margin: 0 0 18px;
   }
-  pre code { background: none; padding: 0; font-size: 13.5px; }
+  pre code { background: none; padding: 0; font-size: 12px; }
   pre .cm { color: var(--muted); }
   pre .pr { color: var(--accent); user-select: none; }
   ul, ol { margin: 0 0 16px; padding-left: 24px; }
   li { margin: 4px 0; }
-  table { border-collapse: collapse; width: 100%; margin: 4px 0 20px; font-size: 14.5px; line-height: 1.6; }
+  table { border-collapse: collapse; width: 100%; margin: 4px 0 20px; font-size: 12.5px; line-height: 1.6; }
   th, td { border: 1px solid var(--line); padding: 7px 10px; text-align: left; vertical-align: top; }
   th { background: var(--grey-soft); font-weight: 600; }
   td code { white-space: nowrap; }
 
+  tr.hl td { background: #f3f8fd; }
   .goals { border: 1px solid var(--line); border-radius: 8px; padding: 14px 20px 6px; margin: 0 0 28px; background: #fafbfc; }
-  .goals h4 { margin: 0 0 6px; font-size: 14px; color: var(--muted); }
+  .goals h4 { margin: 0 0 6px; font-size: 12px; color: var(--muted); }
   .goals ul { margin-bottom: 8px; }
-  .box { border-left: 4px solid var(--line-strong); background: var(--grey-soft); padding: 12px 16px; margin: 0 0 20px; border-radius: 0 6px 6px 0; font-size: 15px; }
+  .box { border-left: 4px solid var(--line-strong); background: var(--grey-soft); padding: 12px 16px; margin: 0 0 20px; border-radius: 0 6px 6px 0; font-size: 13px; }
   .box p:last-child, .box ul:last-child, .box pre:last-child { margin-bottom: 0; }
-  .box .label { display: block; font-weight: 700; font-size: 13px; margin-bottom: 4px; letter-spacing: 0.02em; }
+  .box .label { display: block; font-weight: 700; font-size: 11.5px; margin-bottom: 4px; letter-spacing: 0.02em; }
   .box.note { border-color: var(--accent); background: var(--accent-soft); }
   .box.note .label { color: var(--accent); }
   .box.warn { border-color: var(--kernel); background: var(--kernel-soft); }
@@ -76,20 +77,21 @@
   .box.link .label { color: var(--green); }
 
   /* 정의 상자 */
-  .def { margin: 0 0 22px; border: 1px solid var(--line); border-radius: 6px; overflow: hidden; font-size: 14.5px; line-height: 1.65; }
+  .def { margin: 0 0 22px; border: 1px solid var(--line); border-radius: 6px; overflow: hidden; font-size: 12.5px; line-height: 1.65; }
   .def > div { display: grid; grid-template-columns: 9.5em 1fr; }
   .def > div + div { border-top: 1px solid var(--line); }
   .def dt { margin: 0; padding: 9px 12px; background: var(--grey-soft); font-weight: 700; }
   .def dd { margin: 0; padding: 9px 14px; }
-  .def .en, .glossary .en { display: block; font-weight: 400; font-size: 12px; color: var(--muted); line-height: 1.4; margin-top: 2px; }
+  .def .en, .glossary .en { display: block; font-weight: 400; font-size: 10.5px; color: var(--muted); line-height: 1.4; margin-top: 2px; }
   .glossary .en { display: inline; margin: 0; }
+  td .en { display: block; font-weight: 400; font-size: 10.5px; color: var(--muted); line-height: 1.4; }
   .summary { border: 1px solid var(--line); border-radius: 8px; padding: 16px 20px 8px; margin: 32px 0 20px; }
   .summary h4 { margin: 0 0 8px; }
   .quiz h4 { margin-top: 24px; }
 
   figure { margin: 26px 0 30px; }
   figure svg { display: block; width: 100%; height: auto; }
-  figcaption { font-size: 13.5px; color: var(--muted); margin-top: 8px; text-align: center; }
+  figcaption { font-size: 12px; color: var(--muted); margin-top: 8px; text-align: center; }
   figcaption b { color: var(--ink); }
 
   /* SVG */
@@ -126,9 +128,54 @@
   .toc a { color: var(--ink); text-decoration: none; }
   .toc a:hover { color: var(--accent); }
 
-  @page { size: A4; margin: 18mm 16mm 18mm; }
+  /* ---- 좌측 고정 목차 (side nav) ---- */
+  html { scroll-behavior: smooth; }
+  h2[id], h3[id] { scroll-margin-top: 20px; }
+  .sidenav {
+    position: fixed; top: 0; left: 0; bottom: 0; width: 250px; z-index: 20;
+    overflow-y: auto; overscroll-behavior: contain;
+    background: #fbfcfd; border-right: 1px solid var(--line);
+    padding: 28px 12px 40px 12px; font-size: 12px; line-height: 1.5;
+  }
+  .sidenav .sn-title { display: block; font-weight: 700; color: var(--ink); text-decoration: none; margin: 0 0 4px 8px; font-size: 12px; }
+  .sidenav .sn-sub { color: var(--muted); font-size: 10.5px; margin: 0 0 16px 8px; }
+  .sidenav ol { list-style: none; margin: 0; padding: 0; }
+  .sidenav a.sn-ch, .sidenav a.sn-sec {
+    display: block; text-decoration: none; color: var(--ink); border-radius: 6px;
+  }
+  .sidenav a.sn-ch { padding: 6px 8px; font-weight: 600; }
+  .sidenav a.sn-ch .n { color: var(--muted); font-weight: 500; margin-right: 6px; }
+  .sidenav a.sn-sec { padding: 4px 8px 4px 22px; color: var(--muted); font-size: 11px; }
+  .sidenav a:hover { background: var(--grey-soft); color: var(--ink); }
+  .sidenav ol ol { display: none; margin: 2px 0 8px; border-left: 1px solid var(--line); margin-left: 14px; }
+  .sidenav ol ol a.sn-sec { padding-left: 12px; }
+  .sidenav li.open > ol { display: block; }
+  .sidenav a.on { color: var(--accent); background: var(--accent-soft); }
+  .sidenav a.sn-ch.on .n { color: var(--accent); }
+  .sn-toggle {
+    position: fixed; left: 16px; bottom: 16px; z-index: 30; display: none;
+    border: 1px solid var(--line-strong); background: #fff; color: var(--ink);
+    border-radius: 999px; padding: 8px 16px; font: inherit; font-size: 14px; cursor: pointer;
+    box-shadow: 0 2px 8px rgba(0,0,0,.12);
+  }
+  .sn-backdrop { display: none; position: fixed; inset: 0; background: rgba(0,0,0,.25); z-index: 15; }
+  @media (min-width: 1200px) {
+    body { padding-left: 250px; }
+  }
+  @media (max-width: 1199px) {
+    .sidenav { transform: translateX(-100%); transition: transform .2s ease; box-shadow: 2px 0 12px rgba(0,0,0,.12); }
+    body.sn-open .sidenav { transform: none; }
+    body.sn-open .sn-backdrop { display: block; }
+    .sn-toggle { display: block; }
+    body.sn-open .sn-toggle { left: 266px; }
+  }
+
+  @page {
+    size: A4; margin: 18mm 16mm 18mm;
+    @bottom-center { content: counter(page); font-size: 8pt; color: #59636e; }
+  }
   @media print {
-    body { font-size: 10.5pt; line-height: 1.7; }
+    body { font-size: 9.2pt; line-height: 1.7; }
     main { max-width: none; padding: 0; }
     h2 { break-before: page; margin-top: 0; }
     h3, h4 { break-after: avoid; }
@@ -136,8 +183,78 @@
     .glossary tr { break-inside: avoid; }
     table.glossary { break-inside: auto; }
     a { color: inherit; text-decoration: none; }
+    pre { white-space: pre-wrap; overflow: visible; }
+    .sidenav, .sn-toggle, .sn-backdrop { display: none !important; }
+    body { padding-left: 0 !important; }
   }
 </style>
+<script>
+/* 좌측 고정 목차: h1·h2[id]·h3에서 자동 생성, 스크롤 위치에 따라 현재 장/절 강조 */
+document.addEventListener('DOMContentLoaded', function () {
+  var main = document.querySelector('main');
+  if (!main) return;
+  var h1 = main.querySelector('h1'), sub = main.querySelector('.subtitle');
+  var nav = document.createElement('nav');
+  nav.className = 'sidenav'; nav.setAttribute('aria-label', '목차');
+  var html = '<a class="sn-title" href="#top">' + (h1 ? h1.textContent : document.title) + '</a>';
+  if (sub) html += '<p class="sn-sub">' + sub.textContent + '</p>';
+  if (h1) h1.id = h1.id || 'top';
+  var items = [], root = document.createElement('ol'), curList = null, curLi = null;
+  main.querySelectorAll('h2[id], h3').forEach(function (h) {
+    if (h.tagName === 'H2') {
+      var num = h.querySelector('.num'), label = h.textContent;
+      var n = num ? num.textContent : '';
+      if (num) label = label.replace(n, '');
+      curLi = document.createElement('li');
+      var a = document.createElement('a');
+      a.className = 'sn-ch'; a.href = '#' + h.id;
+      a.innerHTML = (n ? '<span class="n">' + n + '</span>' : '') ;
+      a.appendChild(document.createTextNode(label.trim()));
+      curLi.appendChild(a); root.appendChild(curLi);
+      curList = document.createElement('ol'); curLi.appendChild(curList);
+      items.push({ h: h, a: a, li: curLi });
+    } else if (curLi) {
+      var m = h.textContent.match(/^(\d+)\.(\d+)/);
+      if (!h.id) h.id = m ? 'sec' + m[1] + '-' + m[2] : 'sec-' + items.length;
+      var li = document.createElement('li'), b = document.createElement('a');
+      b.className = 'sn-sec'; b.href = '#' + h.id; b.textContent = h.textContent.trim();
+      li.appendChild(b); curList.appendChild(li);
+      items.push({ h: h, a: b, li: curLi });
+    }
+  });
+  root.querySelectorAll('ol').forEach(function (o) { if (!o.children.length) o.remove(); });
+  nav.innerHTML = html; nav.appendChild(root);
+  var btn = document.createElement('button');
+  btn.className = 'sn-toggle'; btn.type = 'button'; btn.textContent = '☰ 목차';
+  var bd = document.createElement('div'); bd.className = 'sn-backdrop';
+  document.body.prepend(bd); document.body.prepend(nav); document.body.appendChild(btn);
+  function setOpen(v) { document.body.classList.toggle('sn-open', v); btn.textContent = v ? '✕ 닫기' : '☰ 목차'; }
+  btn.addEventListener('click', function () { setOpen(!document.body.classList.contains('sn-open')); });
+  bd.addEventListener('click', function () { setOpen(false); });
+  nav.addEventListener('click', function (e) { if (e.target.closest('a')) setOpen(false); });
+
+  var active = null, ticking = false;
+  function update() {
+    ticking = false;
+    var cur = null;
+    for (var i = 0; i < items.length; i++) {
+      if (items[i].h.getBoundingClientRect().top <= 80) cur = items[i]; else break;
+    }
+    if (cur === active) return;
+    nav.querySelectorAll('a.on').forEach(function (x) { x.classList.remove('on'); });
+    nav.querySelectorAll('li.open').forEach(function (x) { x.classList.remove('open'); });
+    active = cur;
+    if (!cur) return;
+    cur.li.classList.add('open');
+    cur.li.querySelector('a.sn-ch').classList.add('on');
+    if (cur.a.classList.contains('sn-sec')) cur.a.classList.add('on');
+    var r = cur.a.getBoundingClientRect(), nr = nav.getBoundingClientRect();
+    if (r.top < nr.top + 60 || r.bottom > nr.bottom - 60) nav.scrollTop += r.top - nr.top - nr.height / 3;
+  }
+  window.addEventListener('scroll', function () { if (!ticking) { ticking = true; requestAnimationFrame(update); } }, { passive: true });
+  update();
+});
+</script>
 </head>
 <body>
 
@@ -160,7 +277,7 @@
 
 <h3 style="margin-top:0">들어가며</h3>
 <p>프론트엔드 개발자는 운영체제를 직접 다룰 일이 거의 없다. 브라우저가 그 사이를 막아 주기 때문이다. 그런데 서버와 인프라로 넘어오면 사정이 달라진다. "포트가 이미 사용 중이다", "파드가 OOMKilled로 죽었다", "종료 코드 137", "Permission denied", "too many open files" 같은 메시지는 모두 운영체제가 보내는 말이다. 운영체제를 모르면 이 메시지들을 외워서 대응할 수밖에 없다.</p>
-<p>이 교재는 운영체제 전체를 다루지 않는다. 뒤에서 배울 네트워크, 백엔드, 컨테이너와 쿠버네티스를 이해하는 데 필요한 만큼만 다룬다. 마지막 7장에서는 앞의 여섯 장에서 배운 개념만으로 컨테이너가 무엇인지 설명한다. 컨테이너는 새로운 기술이 아니라 운영체제 기능을 조합한 것이기 때문이다.</p>
+<p>이 교재는 운영체제 전체를 다루지 않는다. 뒤에서 배울 네트워크, 백엔드, 컨테이너와 쿠버네티스를 이해하는 데 필요한 만큼만 다룬다. 7장에서는 앞의 여섯 장에서 배운 개념만으로 컨테이너가 무엇인지 설명한다. 컨테이너는 새로운 기술이 아니라 운영체제 기능을 조합한 것이기 때문이다. 마지막 8장에서는 네트워크를 계층으로 나눠 보고, 각 계층을 운영체제의 어느 부분이 처리하는지 살펴본다. 1부 네트워크로 넘어가는 다리 역할을 한다.</p>
 
 <div class="toc">
   <ol>
@@ -171,14 +288,15 @@
     <li><a href="#ch5">사용자와 권한</a></li>
     <li><a href="#ch6">리눅스와 셸 실무</a></li>
     <li><a href="#ch7">컨테이너의 정체</a></li>
+    <li><a href="#ch8">네트워크 계층과 운영체제</a></li>
   </ol>
-  <p style="margin:0 0 8px; font-size:14px; color:var(--muted)">부록: <a href="#appA">A. 확인 문제 해답</a> · <a href="#appB">B. 용어 정리</a></p>
+  <p style="margin:0 0 8px; font-size:12px; color:var(--muted)">부록: <a href="#appA">A. 확인 문제 해답</a> · <a href="#appB">B. 용어 정리</a></p>
 </div>
 
 <h4>실습 환경</h4>
 <p>macOS도 유닉스 계열이라 기본 명령은 대부분 같다. 하지만 커널이 리눅스가 아니므로 <code>/proc</code>, 네임스페이스, cgroup처럼 리눅스에만 있는 기능은 맥에서 볼 수 없다. 서버는 거의 전부 리눅스에서 돌기 때문에 실습은 리눅스에서 하는 것이 맞다. 가장 간단한 방법은 Docker로 리눅스 컨테이너를 하나 띄우는 것이다.</p>
 <pre><code><span class="pr">$ </span>docker run -it --rm --cap-add=SYS_PTRACE ubuntu:24.04 bash
-<span class="pr"># </span>apt update &amp;&amp; apt install -y procps psmisc strace lsof iproute2 less</code></pre>
+<span class="pr"># </span>apt update &amp;&amp; apt install -y procps psmisc strace lsof iproute2 less curl netcat-openbsd</code></pre>
 <p><code>--rm</code>은 셸에서 나가면 컨테이너를 지운다는 뜻이다. 실습 중에 무엇을 망가뜨려도 다시 띄우면 처음 상태로 돌아온다. <code>--cap-add=SYS_PTRACE</code>는 1장에서 쓸 <code>strace</code>를 위한 옵션인데, 그 의미는 5장에서 다룬다. 프롬프트의 <code>$</code>는 일반 사용자, <code>#</code>은 root를 뜻한다.</p>
 
 <!-- ============================================================ -->
@@ -208,7 +326,7 @@
     <tr><td>CPU</td><td>프로세스, 스레드</td><td>2장</td></tr>
     <tr><td>메모리(RAM)</td><td>가상 메모리 (프로세스마다 독립된 주소 공간)</td><td>3장</td></tr>
     <tr><td>디스크</td><td>파일과 디렉터리</td><td>4장</td></tr>
-    <tr><td>네트워크 카드</td><td>소켓</td><td>4장, 1부 네트워크</td></tr>
+    <tr><td>네트워크 카드</td><td>소켓</td><td>4장, 8장</td></tr>
   </tbody>
 </table>
 <p>프론트엔드 개발에 비유하면, 운영체제는 프로그램에게 브라우저 같은 존재다. 웹 페이지가 그래픽 카드를 직접 다루지 않고 DOM과 Canvas API를 쓰듯, 프로그램도 하드웨어를 직접 다루지 않고 운영체제가 제공하는 기능을 쓴다. 브라우저가 탭끼리 서로의 메모리를 들여다보지 못하게 막는 것도 운영체제가 프로세스를 격리하는 것과 같은 원리다.</p>
@@ -1978,6 +2096,569 @@ CMD ["node", "server.js"]</code></pre>
 </div>
 
 <!-- ============================================================ -->
+<h2 id="ch8"><span class="num">8장</span>네트워크 계층과 운영체제</h2>
+
+<div class="goals">
+  <h4>학습 목표</h4>
+  <ul>
+    <li>네트워크 기능을 계층으로 나누는 이유와 캡슐화를 설명할 수 있다.</li>
+    <li>OSI 7계층과 TCP/IP 4계층의 대응 관계를 정리하고, 각 계층을 커널과 애플리케이션 중 누가 처리하는지 구분할 수 있다.</li>
+    <li>3계층(IP)은 호스트까지, 4계층(TCP·UDP)은 프로세스까지 데이터를 전달한다는 것을 설명할 수 있다.</li>
+    <li>HTTP가 TCP 연결 위를 오가는 메시지라는 것을 확인하고, L4 장비와 L7 장비의 차이를 설명할 수 있다.</li>
+  </ul>
+</div>
+
+<p>브라우저에서 <code>fetch('https://api.example.com/users')</code> 한 줄을 실행하면, 요청은 내 컴퓨터의 커널과 네트워크 카드를 지나 여러 라우터를 건너 서버의 커널에 닿고, 마지막으로 서버 프로그램에 전달된다. 이 장은 그 과정을 계층이라는 틀로 나눠 보고, 각 계층을 운영체제의 어느 부분이 처리하는지 살펴본다. 네트워크 자체는 1부에서 자세히 다룬다. 여기서는 1부와 4부(쿠버네티스)를 읽는 데 필요한 뼈대를 세우되, 실무에서 가장 자주 만나는 3·4·7계층에 집중한다.</p>
+
+<h3>8.1 왜 계층으로 나누는가</h3>
+<p>서울의 노트북에서 부산의 서버로 HTTP 요청 하나를 보내려면 여러 문제를 풀어야 한다. 비트를 전기 신호나 전파로 바꿔 보내야 하고, 바로 옆 장비에게 넘겨야 하고, 수많은 네트워크를 거쳐 목적지 컴퓨터를 찾아가야 한다. 도중에 잃어버린 데이터는 다시 보내야 하고, 마지막으로 받은 쪽은 그 내용을 "사용자 목록을 달라는 요청"으로 해석해야 한다. 이 모든 일을 프로그램 하나가 처리한다면, 와이파이를 유선으로 바꾸기만 해도 웹 서버 코드를 고쳐야 할 것이다.</p>
+<p>그래서 네트워크는 이 일을 여러 <b>계층</b>으로 나눈다. 각 계층은 한 가지 일만 맡고, 바로 아래 계층이 제공하는 기능을 이용해 바로 위 계층에 기능을 제공한다. 위 계층은 아래 계층이 그 일을 어떻게 하는지 모른다. <code>fetch</code>를 쓰는 프론트엔드 코드가 TCP의 재전송을 모르고, 웹 서버가 랜선으로 연결됐는지 와이파이로 연결됐는지 모르는 것이 이 덕분이다. 1장에서 본 추상화가 네트워크에서는 여러 층으로 쌓여 있다.</p>
+<p>각 계층에서 통신하는 양쪽이 따르는 약속을 <b>프로토콜</b>이라고 한다. IP, TCP, HTTP는 모두 프로토콜의 이름이다.</p>
+<dl class="def">
+  <div><dt>프로토콜<span class="en">protocol</span></dt><dd>통신하는 양쪽이 지키기로 정한 규칙. 주고받는 메시지의 형식과 순서, 각 메시지를 받았을 때의 동작을 정한다.</dd></div>
+</dl>
+
+<h3>8.2 OSI 7계층과 TCP/IP 4계층</h3>
+<p>계층을 나누는 기준으로 가장 널리 알려진 것이 <b>OSI 7계층</b>이다. 국제표준화기구(ISO)가 만든 참조 모형으로, 통신 기능을 일곱 칸으로 나눈다. 실제 인터넷은 이보다 단순한 <b>TCP/IP 4계층</b>을 따라 만들어졌다. 그래도 OSI의 계층 번호는 업계의 공용어로 남았다. "L4 로드밸런서", "L7 라우팅"처럼 장비와 기능을 계층 번호로 부르는 것이 그 예다. L은 계층(layer)의 머리글자다.</p>
+<dl class="def">
+  <div><dt>OSI 모형<span class="en">OSI reference model</span></dt><dd>국제표준화기구(ISO)가 정한 네트워크 통신의 참조 모형. 통신 기능을 물리(Physical), 데이터 링크(Data Link), 네트워크(Network), 전송(Transport), 세션(Session), 표현(Presentation), 응용(Application)의 7계층으로 나눈다.</dd></div>
+  <div><dt>TCP/IP 모형<span class="en">TCP/IP model</span></dt><dd>인터넷에서 실제로 쓰는 프로토콜 묶음(TCP/IP)을 기준으로 통신 기능을 링크(Link), 인터넷(Internet), 전송(Transport), 응용(Application)의 4계층으로 나눈 모형.</dd></div>
+</dl>
+
+<table>
+  <thead><tr><th style="width:15%">계층</th><th>하는 일</th><th style="width:15%">데이터 단위</th><th style="width:14%">주소</th><th style="width:19%">예</th></tr></thead>
+  <tbody>
+    <tr class="hl"><td><b>7 응용</b><span class="en">Application</span></td><td>애플리케이션이 주고받는 메시지의 형식과 의미</td><td>메시지</td><td>URL, 도메인 이름</td><td>HTTP, DNS, gRPC</td></tr>
+    <tr><td>6 표현<span class="en">Presentation</span></td><td>데이터의 표현 형식(인코딩, 압축, 암호화)</td><td colspan="3">TCP/IP에는 따로 없다. 응용 계층이나 TLS가 맡는다</td></tr>
+    <tr><td>5 세션<span class="en">Session</span></td><td>대화의 시작과 끝, 상태 유지</td><td colspan="3">TCP/IP에는 따로 없다. 응용 계층이 맡는다</td></tr>
+    <tr class="hl"><td><b>4 전송</b><span class="en">Transport</span></td><td>호스트 안의 프로세스까지 전달, 전달 보장</td><td>세그먼트(TCP), 데이터그램(UDP)</td><td>포트 번호</td><td>TCP, UDP</td></tr>
+    <tr class="hl"><td><b>3 네트워크</b><span class="en">Network</span></td><td>여러 네트워크를 거쳐 목적지 호스트까지 전달</td><td>패킷</td><td>IP 주소</td><td>IP, ICMP</td></tr>
+    <tr><td>2 데이터 링크<span class="en">Data Link</span></td><td>같은 네트워크 안의 바로 옆 장비까지 전달</td><td>프레임</td><td>MAC 주소</td><td>이더넷, Wi-Fi</td></tr>
+    <tr><td>1 물리<span class="en">Physical</span></td><td>비트를 전기·빛·전파 신호로 바꿔 전송</td><td>비트</td><td>없음</td><td>케이블, 광섬유, 무선</td></tr>
+  </tbody>
+</table>
+<p>1·2계층은 같은 네트워크 안에서 바로 옆 장비로 신호를 넘기는 일이다. 랜카드, 케이블, 스위치, 공유기의 와이파이가 여기에 속한다. 2계층에서 장비를 가리키는 주소가 <b>MAC 주소</b>다. 5·6계층은 TCP/IP 모형에 따로 없다. 로그인 상태 유지는 쿠키나 토큰으로 애플리케이션이 직접 하고, 압축과 문자 인코딩도 HTTP가 처리한다. 백엔드와 인프라 일을 하면서 자주 만나는 것은 3·4·7계층이고, 이 장도 이 세 계층을 중심으로 본다.</p>
+<dl class="def">
+  <div><dt>MAC 주소<span class="en">MAC address</span></dt><dd>네트워크 인터페이스 장치마다 부여되는 48비트 주소. 2계층에서 같은 네트워크 안의 송신 장치와 수신 장치를 가리킨다.</dd></div>
+</dl>
+
+<figure>
+<svg viewBox="0 0 760 372" role="img" aria-label="OSI 7계층, TCP/IP 4계층, 각 계층을 처리하는 곳의 대응">
+  <text class="t tb tc" x="170" y="26">OSI 7계층</text>
+  <text class="t tb tc" x="430" y="26">TCP/IP 4계층</text>
+  <text class="t tb tc" x="645" y="26">처리하는 곳</text>
+
+  <rect class="bx-a" x="40" y="40" width="260" height="40"/><text class="t tb tc" x="170" y="65">L7 응용 (Application)</text>
+  <rect class="bx-g" x="40" y="80" width="260" height="40"/><text class="t tc" x="170" y="105">L6 표현 (Presentation)</text>
+  <rect class="bx-g" x="40" y="120" width="260" height="40"/><text class="t tc" x="170" y="145">L5 세션 (Session)</text>
+  <rect class="bx-a" x="40" y="160" width="260" height="40"/><text class="t tb tc" x="170" y="185">L4 전송 (Transport)</text>
+  <rect class="bx-a" x="40" y="200" width="260" height="40"/><text class="t tb tc" x="170" y="225">L3 네트워크 (Network)</text>
+  <rect class="bx-g" x="40" y="240" width="260" height="40"/><text class="t tc" x="170" y="265">L2 데이터 링크 (Data Link)</text>
+  <rect class="bx-g" x="40" y="280" width="260" height="40"/><text class="t tc" x="170" y="305">L1 물리 (Physical)</text>
+
+  <rect class="bx" x="330" y="40" width="200" height="120"/>
+  <text class="t tb tc" x="430" y="94">응용 (Application)</text><text class="ts tc" x="430" y="114">HTTP, DNS, gRPC</text>
+  <rect class="bx" x="330" y="160" width="200" height="40"/>
+  <text class="t tb" x="344" y="185">전송 (Transport)</text><text class="ts te" x="516" y="185">TCP, UDP</text>
+  <rect class="bx" x="330" y="200" width="200" height="40"/>
+  <text class="t tb" x="344" y="225">인터넷 (Internet)</text><text class="ts te" x="516" y="225">IP, ICMP</text>
+  <rect class="bx" x="330" y="240" width="200" height="80"/>
+  <text class="t tb tc" x="430" y="276">링크 (Link)</text><text class="ts tc" x="430" y="296">이더넷, Wi-Fi</text>
+
+  <rect class="bx-a" x="560" y="40" width="170" height="120"/>
+  <text class="t tb tc" x="645" y="94">애플리케이션</text><text class="ts tc" x="645" y="114">사용자 공간</text>
+  <rect class="bx-k" x="560" y="160" width="170" height="120"/>
+  <text class="t tb tc" x="645" y="212">커널</text><text class="ts tc" x="645" y="232">네트워크 스택, 드라이버</text>
+  <rect class="bx-g" x="560" y="280" width="170" height="40"/>
+  <text class="t tc" x="645" y="305">네트워크 카드, 케이블</text>
+
+  <line class="rule dash" x1="20" y1="160" x2="745" y2="160" style="stroke:var(--red); stroke-width:1.6"/>
+  <text class="ts tr" x="40" y="350">빨간 점선: 사용자 공간과 커널의 경계. 애플리케이션은 소켓 시스템 콜로 이 경계를 넘는다.</text>
+</svg>
+<figcaption><b>그림 8-1.</b> OSI 7계층과 TCP/IP 4계층의 대응. 4계층 이하는 커널이, 7계층은 애플리케이션이 처리한다.</figcaption>
+</figure>
+
+<p>그림의 오른쪽 열이 이 교재에서 가장 중요한 부분이다. 4계층 이하는 커널이 처리하고, 7계층은 애플리케이션이 처리한다. 리눅스 커널 안에는 이더넷, IP, TCP, UDP를 처리하는 코드가 들어 있는데, 이를 <b>네트워크 스택</b>이라고 한다. 애플리케이션과 커널의 경계에는 4장에서 본 소켓이 있다. Node.js나 Go로 서버를 만들 때 TCP 재전송이나 IP 라우팅 코드를 짜지 않는 것은 커널이 대신 처리하기 때문이다. 우리가 짜는 것은 그 위의 7계층, 즉 HTTP 요청을 해석하고 응답을 만드는 코드다.</p>
+<dl class="def">
+  <div><dt>네트워크 스택<span class="en">network stack</span></dt><dd>운영체제 커널 안에서 2~4계층 프로토콜(이더넷, IP, TCP, UDP 등)을 처리하는 코드의 묶음. 프로토콜 스택이라고도 한다.</dd></div>
+</dl>
+
+<h3>8.3 캡슐화</h3>
+<p>계층은 데이터를 보낼 때 이렇게 동작한다. 애플리케이션이 HTTP 메시지를 소켓에 쓰면, 커널의 TCP가 그 앞에 TCP 헤더를 붙인다. 헤더에는 출발지·목적지 포트와 순번 같은 TCP의 제어 정보가 들어 있다. 이어서 IP가 그 앞에 IP 헤더를 붙이고, 이더넷이 이더넷 헤더와 트레일러를 붙여 네트워크 카드로 내보낸다. 이처럼 각 계층이 위에서 받은 데이터를 통째로 내용물로 삼아 자기 헤더로 감싸는 것을 <b>캡슐화</b>라고 한다. 받는 쪽은 아래 계층부터 헤더를 하나씩 떼어 내며 위로 올린다.</p>
+<dl class="def">
+  <div><dt>캡슐화<span class="en">encapsulation</span></dt><dd>데이터를 아래 계층으로 내려보낼 때 각 계층이 위 계층의 데이터 전체를 내용물로 삼아 자기 헤더를 붙이는 과정. 받는 쪽은 역순으로 헤더를 떼어 낸다.</dd></div>
+  <div><dt>헤더<span class="en">header</span></dt><dd>계층별 데이터 단위의 앞부분에 붙어, 그 계층의 처리에 필요한 주소, 길이, 제어 정보를 담는 영역.</dd></div>
+  <div><dt>페이로드<span class="en">payload</span></dt><dd>계층별 데이터 단위에서 헤더(와 트레일러)를 뺀 나머지. 그 계층이 실어 나르는 내용물이다.</dd></div>
+</dl>
+
+<figure>
+<svg viewBox="0 0 760 290" role="img" aria-label="HTTP 메시지가 TCP, IP, 이더넷 헤더로 차례로 감싸지는 캡슐화">
+  <text class="t tb" x="20" y="62">L7 HTTP 메시지</text>
+  <rect class="bx-gr" x="430" y="40" width="270" height="34"/><text class="t tc" x="565" y="62">GET /users HTTP/1.1 …</text>
+
+  <text class="t tb" x="20" y="122">L4 TCP 세그먼트</text>
+  <rect class="bx-a" x="350" y="100" width="80" height="34"/><text class="ts tc" x="390" y="121">TCP 헤더</text>
+  <rect class="bx-g" x="430" y="100" width="270" height="34"/><text class="t tc" x="565" y="122">HTTP 메시지 (페이로드)</text>
+
+  <text class="t tb" x="20" y="182">L3 IP 패킷</text>
+  <rect class="bx-a" x="270" y="160" width="80" height="34"/><text class="ts tc" x="310" y="181">IP 헤더</text>
+  <rect class="bx-g" x="350" y="160" width="80" height="34"/><text class="ts tc" x="390" y="181">TCP 헤더</text>
+  <rect class="bx-g" x="430" y="160" width="270" height="34"/><text class="t tc" x="565" y="182">HTTP 메시지</text>
+
+  <text class="t tb" x="20" y="242">L2 이더넷 프레임</text>
+  <rect class="bx-a" x="190" y="220" width="80" height="34"/><text class="ts tc" x="230" y="241">이더넷 헤더</text>
+  <rect class="bx-g" x="270" y="220" width="80" height="34"/><text class="ts tc" x="310" y="241">IP 헤더</text>
+  <rect class="bx-g" x="350" y="220" width="80" height="34"/><text class="ts tc" x="390" y="241">TCP 헤더</text>
+  <rect class="bx-g" x="430" y="220" width="270" height="34"/><text class="t tc" x="565" y="242">HTTP 메시지</text>
+  <rect class="bx-a" x="700" y="220" width="40" height="34"/><text class="ts tc" x="720" y="241">FCS</text>
+
+  <text class="ts tc" x="230" y="274">14바이트</text>
+  <text class="ts tc" x="310" y="274">20바이트~</text>
+  <text class="ts tc" x="390" y="274">20바이트~</text>
+  <text class="ts tc" x="720" y="274">4바이트</text>
+</svg>
+<figcaption><b>그림 8-2.</b> 캡슐화. 파란 칸이 각 계층에서 새로 붙는 부분이다. 보낼 때는 위에서 아래로 붙이고, 받을 때는 아래에서 위로 떼어 낸다. FCS는 프레임이 깨지지 않았는지 검사하는 값이다.</figcaption>
+</figure>
+
+<p>각 계층은 자기 헤더만 읽는다. 라우터는 IP 헤더의 목적지 주소만 보고, 그 안에 든 TCP 헤더나 HTTP 메시지는 그저 실어 나르는 짐으로 다룬다. 계층마다 데이터 단위의 이름이 다른 것도 이 때문이다. 같은 데이터라도 TCP 입장에서는 <b>세그먼트</b>, IP 입장에서는 <b>패킷</b>, 이더넷 입장에서는 <b>프레임</b>이다. 일상에서는 구분 없이 모두 "패킷"이라고 부르는 경우가 많다.</p>
+<dl class="def">
+  <div><dt>세그먼트<span class="en">segment</span></dt><dd>TCP가 다루는 데이터 단위. TCP 헤더와 페이로드로 이루어진다.</dd></div>
+  <div><dt>패킷<span class="en">packet</span></dt><dd>IP가 다루는 데이터 단위. IP 헤더와 페이로드로 이루어진다. 일상에서는 네트워크로 오가는 데이터 덩어리를 두루 가리키기도 한다.</dd></div>
+  <div><dt>프레임<span class="en">frame</span></dt><dd>2계층(이더넷 등)이 다루는 데이터 단위. 2계층 헤더, 페이로드, 오류 검출용 트레일러로 이루어진다.</dd></div>
+</dl>
+<div class="box note"><span class="label">참고</span>
+<p>이더넷 프레임 하나에 실을 수 있는 페이로드 크기(MTU)는 보통 1500바이트다. 그보다 큰 HTTP 응답은 TCP가 여러 세그먼트로 잘라 보내고, 받는 쪽 TCP가 순서대로 다시 이어 붙인다. 애플리케이션은 데이터가 잘렸다는 사실을 모른다.</p>
+</div>
+
+<h3>8.4 3계층: IP는 호스트까지 데려다준다</h3>
+<p>3계층은 여러 네트워크를 거쳐 목적지 컴퓨터까지 패킷을 전달한다. 인터넷은 수많은 작은 네트워크가 라우터로 이어진 구조이고, 그 위에서 쓰는 3계층 프로토콜이 <b>IP</b>다. IP는 패킷마다 출발지와 목적지의 <b>IP 주소</b>를 헤더에 적는다.</p>
+<dl class="def">
+  <div><dt>IP<span class="en">Internet Protocol</span></dt><dd>인터넷의 3계층 프로토콜. 출발지와 목적지 IP 주소를 적은 패킷을 여러 네트워크를 거쳐 목적지 호스트까지 전달하며, 전달 여부와 순서는 보장하지 않는다.</dd></div>
+  <div><dt>IP 주소<span class="en">IP address</span></dt><dd>IP 네트워크에서 호스트의 네트워크 인터페이스를 가리키는 주소. IPv4는 32비트, IPv6는 128비트다.</dd></div>
+</dl>
+<p>패킷을 받은 <b>라우터</b>는 목적지 IP 주소를 자기 <b>라우팅 테이블</b>에 비추어 다음에 넘길 장비를 고른다. 라우터는 전체 경로를 알지 못한다. 다음 한 걸음만 정하고, 이 결정이 라우터마다 반복되어 패킷이 목적지에 닿는다. 이 과정을 라우팅이라고 한다.</p>
+<dl class="def">
+  <div><dt>라우터<span class="en">router</span></dt><dd>둘 이상의 네트워크에 연결되어, 받은 패킷의 목적지 IP 주소에 따라 다음으로 보낼 곳을 골라 전달하는 3계층 장치.</dd></div>
+  <div><dt>라우팅 테이블<span class="en">routing table</span></dt><dd>목적지 네트워크마다 패킷을 내보낼 인터페이스와 다음 장비(게이트웨이)를 적어 둔 표. 라우터뿐 아니라 일반 호스트도 가진다.</dd></div>
+</dl>
+
+<figure>
+<svg viewBox="0 0 760 262" role="img" aria-label="패킷이 라우터 두 개를 거치는 동안 MAC 주소는 구간마다 바뀌고 IP 주소는 유지된다">
+  <text class="ts tc" x="180" y="52">네트워크 1</text>
+  <text class="ts tc" x="380" y="52">네트워크 2</text>
+  <text class="ts tc" x="580" y="52">네트워크 3</text>
+
+  <rect class="bx-a" x="30" y="40" width="100" height="50" rx="6"/><text class="t tb tc" x="80" y="70">호스트 A</text>
+  <rect class="bx-g" x="230" y="40" width="100" height="50" rx="6"/><text class="t tb tc" x="280" y="70">라우터 1</text>
+  <rect class="bx-g" x="430" y="40" width="100" height="50" rx="6"/><text class="t tb tc" x="480" y="70">라우터 2</text>
+  <rect class="bx-gr" x="630" y="40" width="100" height="50" rx="6"/><text class="t tb tc" x="680" y="70">서버 B</text>
+  <path class="ln" d="M130,72 H228"/>
+  <path class="ln" d="M330,72 H428"/>
+  <path class="ln" d="M530,72 H628"/>
+
+  <rect class="bx-k" x="95" y="112" width="170" height="40"/>
+  <text class="ts tc" x="180" y="128">MAC (2계층)</text><text class="t tc tm" x="180" y="145">A → R1</text>
+  <rect class="bx-a" x="95" y="152" width="170" height="58"/>
+  <text class="ts tc" x="180" y="168">IP (3계층)</text><text class="ts tc tm" x="180" y="185">192.0.2.5 → 203.0.113.7</text><text class="ts tc" x="180" y="202">TTL 64</text>
+
+  <rect class="bx-k" x="295" y="112" width="170" height="40"/>
+  <text class="ts tc" x="380" y="128">MAC (2계층)</text><text class="t tc tm" x="380" y="145">R1 → R2</text>
+  <rect class="bx-a" x="295" y="152" width="170" height="58"/>
+  <text class="ts tc" x="380" y="168">IP (3계층)</text><text class="ts tc tm" x="380" y="185">192.0.2.5 → 203.0.113.7</text><text class="ts tc" x="380" y="202">TTL 63</text>
+
+  <rect class="bx-k" x="495" y="112" width="170" height="40"/>
+  <text class="ts tc" x="580" y="128">MAC (2계층)</text><text class="t tc tm" x="580" y="145">R2 → B</text>
+  <rect class="bx-a" x="495" y="152" width="170" height="58"/>
+  <text class="ts tc" x="580" y="168">IP (3계층)</text><text class="ts tc tm" x="580" y="185">192.0.2.5 → 203.0.113.7</text><text class="ts tc" x="580" y="202">TTL 62</text>
+
+  <text class="ts tk" x="95" y="240">MAC 주소: 구간마다 새로 쓴다</text>
+  <text class="ts ta" x="380" y="240">IP 주소: 끝까지 그대로 (TTL만 1씩 준다)</text>
+</svg>
+<figcaption><b>그림 8-3.</b> 패킷이 라우터를 건너는 모습(NAT가 없는 경우). 2계층 헤더는 구간마다 바뀌고, 3계층 헤더의 주소는 출발지에서 목적지까지 유지된다.</figcaption>
+</figure>
+
+<p>그림에서 구간마다 바뀌는 것은 2계층의 MAC 주소다. 2계층은 같은 네트워크 안의 바로 다음 장비까지만 책임지므로, 라우터는 프레임을 받을 때마다 이더넷 헤더를 떼고 다음 구간용으로 새로 붙인다. 반면 IP 헤더의 출발지와 목적지는 처음부터 끝까지 그대로다. IP 헤더에서 바뀌는 것은 TTL이라는 값뿐이다. TTL은 라우터를 하나 지날 때마다 1씩 줄고, 0이 되면 그 패킷은 버려진다. 경로 설정이 잘못되어 패킷이 네트워크를 끝없이 떠도는 일을 막는 장치다. 실제 네트워크에는 IP 주소를 바꿔 쓰는 NAT 장비가 끼어드는 경우가 많은데, NAT는 1부에서 다룬다.</p>
+<p>IP는 최선을 다해 전달할 뿐 결과를 보장하지 않는다. 패킷은 도중에 사라질 수도 있고, 보낸 순서와 다르게 도착할 수도 있고, 같은 패킷이 두 번 도착할 수도 있다. 또 IP 주소는 호스트까지만 가리킨다. 서버에 nginx와 node가 함께 떠 있다면, IP 헤더만으로는 이 패킷이 둘 중 누구에게 가야 하는지 알 수 없다. 이 두 문제를 4계층이 맡는다.</p>
+<p>리눅스에서 내 IP 주소와 라우팅 테이블은 다음처럼 확인한다.</p>
+<pre><code><span class="pr"># </span>ip addr
+1: lo: &lt;LOOPBACK,UP,LOWER_UP&gt; mtu 65536 ...
+    inet 127.0.0.1/8 scope host lo
+2: eth0@if7: &lt;BROADCAST,MULTICAST,UP,LOWER_UP&gt; mtu 1500 ...
+    link/ether 02:42:ac:11:00:02 brd ff:ff:ff:ff:ff:ff link-netnsid 0
+    inet 172.17.0.2/16 brd 172.17.255.255 scope global eth0
+<span class="pr"># </span>ip route
+default via 172.17.0.1 dev eth0
+172.17.0.0/16 dev eth0 proto kernel scope link src 172.17.0.2
+<span class="cm"># 번호와 주소는 환경마다 다르다</span></code></pre>
+<p><code>lo</code>는 <b>루프백</b> 인터페이스다. 127.0.0.1로 보낸 패킷은 실제 네트워크로 나가지 않고 같은 호스트 안으로 되돌아온다. <code>localhost</code>가 가리키는 곳이 여기다. <code>eth0</code>의 <code>link/ether</code> 뒤가 MAC 주소, <code>inet</code> 뒤가 IP 주소다. <code>172.17.0.2/16</code>의 <code>/16</code>은 앞의 16비트가 네트워크를 나타낸다는 뜻이다. 이 표기법(CIDR)은 1부에서 자세히 다룬다. 라우팅 테이블은 "172.17.0.0/16 대역은 eth0으로 직접 보내고, 나머지(<code>default</code>)는 172.17.0.1에게 넘긴다"는 뜻이다. 일반 컴퓨터도 이렇게 작은 라우팅 테이블을 갖고 있다.</p>
+<dl class="def">
+  <div><dt>루프백<span class="en">loopback</span></dt><dd>보낸 패킷을 실제 네트워크로 내보내지 않고 같은 호스트 안으로 되돌리는 가상 네트워크 인터페이스. IPv4 주소는 127.0.0.1이다.</dd></div>
+</dl>
+
+<h3>8.5 4계층: TCP와 UDP는 프로세스까지 데려다준다</h3>
+<p>4계층은 호스트에 도착한 데이터를 그 안의 올바른 프로세스에게 전달한다. 이때 쓰는 것이 4장에서 본 포트 번호다. 서버 프로세스는 소켓을 특정 포트에 묶어 두고, 커널은 도착한 세그먼트의 목적지 포트를 보고 그 포트에 묶인 소켓으로 데이터를 넣는다. 정리하면 IP 주소는 "어느 컴퓨터"를, 포트 번호는 "그 컴퓨터의 어느 소켓", 곧 어느 프로세스를 가리킨다.</p>
+<p>연결을 시작하는 클라이언트 쪽에도 포트가 필요하다. 브라우저는 포트를 직접 고르지 않고, 커널이 비어 있는 번호 하나를 골라 붙여 준다. 리눅스는 기본적으로 32768~60999 사이에서 고른다. 그래서 TCP 연결 하나는 (프로토콜, 출발지 IP, 출발지 포트, 목적지 IP, 목적지 포트) 다섯 값으로 구분된다. 같은 서버의 443번 포트에 수천 명이 동시에 접속해도 섞이지 않는 것은 출발지 IP와 포트가 서로 다르기 때문이다.</p>
+<dl class="def">
+  <div><dt>임시 포트<span class="en">ephemeral port</span></dt><dd>클라이언트가 연결을 시작할 때 커널이 정해진 범위에서 자동으로 골라 붙이는 출발지 포트 번호.</dd></div>
+</dl>
+<p>4계층의 대표 프로토콜은 TCP와 UDP 두 가지다. 둘 다 포트로 프로세스를 구분하지만, IP가 보장하지 않는 부분을 어떻게 다루느냐가 다르다.</p>
+
+<h4>TCP</h4>
+<p><b>TCP</b>는 IP의 부족한 점을 메운다. 데이터를 보내기 전에 먼저 상대와 연결을 맺고, 보내는 데이터에 순번을 매긴다. 받는 쪽은 어디까지 받았는지 확인 응답(ACK)을 돌려주고, 보내는 쪽은 일정 시간 안에 확인이 오지 않으면 다시 보낸다. 받는 쪽은 순번을 보고 순서를 바로잡고 중복을 버린다. 그 결과 애플리케이션은 IP 아래에서 무슨 일이 있었든 보낸 바이트가 빠짐없이 순서대로 도착한다고 믿고 쓸 수 있다.</p>
+<p>연결을 맺는 절차를 <b>3-way 핸드셰이크</b>라고 한다. 클라이언트가 SYN을 보내고, 서버가 SYN+ACK로 답하고, 클라이언트가 ACK를 보내면 연결이 성립한다. 이 과정에서 양쪽은 서로가 쓸 시작 순번을 확인한다.</p>
+<dl class="def">
+  <div><dt>TCP<span class="en">Transmission Control Protocol</span></dt><dd>연결을 맺은 두 끝점 사이에서 바이트 스트림을 빠짐없이 순서대로 전달하는 4계층 프로토콜. 순번, 확인 응답, 재전송으로 이를 보장한다.</dd></div>
+  <div><dt>3-way 핸드셰이크<span class="en">three-way handshake</span></dt><dd>TCP 연결을 맺기 위해 SYN, SYN+ACK, ACK 세 세그먼트를 주고받아 양쪽의 시작 순번을 맞추는 절차.</dd></div>
+</dl>
+
+<figure>
+<svg viewBox="0 0 760 350" role="img" aria-label="TCP 3-way 핸드셰이크와 그 뒤의 데이터 전송">
+  <text class="t tb tc" x="150" y="30">클라이언트</text><text class="ts tc" x="150" y="46">임시 포트 51234</text>
+  <text class="t tb tc" x="530" y="30">서버</text><text class="ts tc" x="530" y="46">포트 3000</text>
+  <line class="rule" x1="150" y1="56" x2="150" y2="336"/>
+  <line class="rule" x1="530" y1="56" x2="530" y2="336"/>
+
+  <path class="ln-a" d="M150,70 L528,108"/>
+  <text class="t tc tm" x="340" y="80">SYN  seq=100</text>
+  <path class="ln-a" d="M530,120 L152,158"/>
+  <text class="t tc tm" x="300" y="124">SYN+ACK  seq=300, ack=101</text>
+  <path class="ln-a" d="M150,170 L528,208"/>
+  <text class="t tc tm" x="340" y="180">ACK  ack=301</text>
+
+  <line class="rule dash" x1="130" y1="226" x2="550" y2="226"/>
+
+  <path class="ln" d="M150,242 L528,280"/>
+  <text class="t tc" x="340" y="252">HTTP 요청 (데이터)</text>
+  <path class="ln" d="M530,292 L152,330"/>
+  <text class="t tc" x="340" y="302">ACK + HTTP 응답</text>
+
+  <text class="ts" x="560" y="136">① 연결 맺기</text>
+  <text class="ts" x="560" y="152">(3-way 핸드셰이크)</text>
+  <text class="ts" x="560" y="290">② 데이터 주고받기</text>
+  <text class="ts" x="560" y="306">(받을 때마다 ACK)</text>
+</svg>
+<figcaption><b>그림 8-4.</b> TCP 연결. 세 번의 교환으로 연결을 맺은 뒤에야 HTTP 요청이 오간다. 아래로 갈수록 시간이 흐른다.</figcaption>
+</figure>
+
+<p>핸드셰이크에는 왕복 한 번의 시간이 든다. 왕복에 150ms가 걸리는 먼 서버라면 요청을 보내기도 전에 150ms를 쓰는 셈이다. HTTP가 연결을 끊지 않고 여러 요청에 다시 쓰는 것(keep-alive)이나, 서버가 데이터베이스와의 연결을 미리 여러 개 열어 두고 돌려 쓰는 것(연결 풀)은 이 시간을 아끼기 위해서다.</p>
+<p>TCP가 전달하는 것이 메시지가 아니라 끊김 없는 바이트의 흐름(바이트 스트림)이라는 점도 기억해 둘 만하다. 보내는 쪽이 100바이트를 두 번 써도 받는 쪽은 200바이트를 한 번에 읽을 수 있고, 반대로 여러 번에 나눠 읽을 수도 있다. TCP는 메시지가 어디서 끝나는지 모른다. 그래서 메시지의 경계는 7계층 프로토콜이 정한다. HTTP가 <code>Content-Length</code> 헤더로 본문 길이를 알려 주는 것이 그 예다.</p>
+
+<h4>UDP</h4>
+<p><b>UDP</b>는 포트로 프로세스를 구분하는 일만 하고, 나머지는 IP처럼 보장하지 않는다. 연결을 맺지 않고 바로 보내며, 잃어버린 데이터를 다시 보내지도 않는다. 대신 핸드셰이크와 재전송 대기가 없어 지연이 적고, 보낸 단위(데이터그램)가 그대로 받는 쪽에 전달된다. 질문 하나에 답 하나로 끝나는 DNS 조회, 늦게 온 데이터는 쓸모가 없는 음성·영상 통화가 UDP를 쓴다. HTTP/3는 UDP 위에 신뢰성을 직접 구현한 QUIC이라는 프로토콜을 쓴다.</p>
+<dl class="def">
+  <div><dt>UDP<span class="en">User Datagram Protocol</span></dt><dd>연결을 맺지 않고 데이터그램 단위로 데이터를 보내는 4계층 프로토콜. 포트로 프로세스를 구분할 뿐 전달 여부와 순서는 보장하지 않는다.</dd></div>
+</dl>
+<table>
+  <thead><tr><th style="width:18%"></th><th>TCP</th><th>UDP</th></tr></thead>
+  <tbody>
+    <tr><td>연결</td><td>맺는다(3-way 핸드셰이크)</td><td>맺지 않는다</td></tr>
+    <tr><td>전달 보장</td><td>잃어버리면 다시 보내고 순서를 맞춘다</td><td>보장하지 않는다</td></tr>
+    <tr><td>데이터 경계</td><td>없다(바이트 스트림)</td><td>보낸 단위 그대로(데이터그램)</td></tr>
+    <tr><td>지연</td><td>연결 수립과 재전송 대기만큼 늘어난다</td><td>적다</td></tr>
+    <tr><td>쓰임</td><td>HTTP/1.1·HTTP/2, 데이터베이스 접속, SSH</td><td>DNS, 음성·영상 통화, HTTP/3(QUIC)</td></tr>
+  </tbody>
+</table>
+
+<h3>8.6 소켓: 커널과 애플리케이션의 경계</h3>
+<p>4계층까지는 커널이 처리한다고 했다. 애플리케이션은 소켓 시스템 콜로 커널에 일을 맡긴다. 서버가 요청을 받기까지의 흐름은 다음과 같다.</p>
+<ol>
+  <li><code>socket()</code>: 소켓을 만든다. 커널은 fd를 하나 돌려준다(4장).</li>
+  <li><code>bind()</code>: 소켓을 IP 주소와 포트에 묶는다. 다른 소켓이 이미 쓰는 포트면 <code>EADDRINUSE</code>로 거절된다.</li>
+  <li><code>listen()</code>: 이 소켓을 연결을 기다리는 리슨 소켓으로 바꾼다. 이제 이 포트로 들어오는 핸드셰이크는 커널이 알아서 처리한다.</li>
+  <li><code>accept()</code>: 핸드셰이크가 끝난 연결을 하나 꺼낸다. 커널은 그 연결 전용 소켓을 새로 만들고 새 fd를 돌려준다.</li>
+  <li><code>read()</code>·<code>write()</code>: 연결 소켓의 fd로 데이터를 주고받는다. 끝나면 <code>close()</code>로 닫는다.</li>
+</ol>
+<p>클라이언트는 더 단순하다. <code>socket()</code>으로 소켓을 만들고 <code>connect()</code>로 서버에 연결한다. 핸드셰이크는 <code>connect()</code> 안에서 커널이 한다. Node.js의 <code>http.createServer().listen(3000)</code>이나 Go의 <code>http.ListenAndServe(":3000", nil)</code>은 내부에서 이 시스템 콜들을 차례로 호출한다.</p>
+
+<figure>
+<svg viewBox="0 0 760 390" role="img" aria-label="서버의 시스템 콜과, 소켓 뒤에서 커널이 처리하는 핸드셰이크·accept 큐·수신 및 송신 버퍼">
+  <rect class="band-a" x="20" y="20" width="620" height="100"/>
+  <text class="ts ta" x="32" y="38">사용자 공간: 서버 프로세스</text>
+  <rect class="band-k" x="20" y="140" width="620" height="235"/>
+  <text class="ts tk" x="32" y="158">커널</text>
+  <line class="rule dash" x1="20" y1="130" x2="640" y2="130" style="stroke:var(--red); stroke-width:1.6"/>
+  <text class="ts tr" x="648" y="134">소켓 시스템 콜</text>
+
+  <rect class="bx-a" x="40" y="48" width="140" height="56" rx="6"/>
+  <text class="t tc tm" x="110" y="71">socket() bind()</text><text class="t tc tm" x="110" y="91">listen()</text>
+  <rect class="bx-a" x="200" y="48" width="140" height="56" rx="6"/>
+  <text class="t tc tm" x="270" y="71">accept()</text><text class="ts tc" x="270" y="91">완성된 연결 꺼냄</text>
+  <rect class="bx-a" x="360" y="48" width="128" height="56" rx="6"/>
+  <text class="t tc tm" x="424" y="71">read()</text><text class="ts tc" x="424" y="91">요청 바이트 받음</text>
+  <rect class="bx-a" x="500" y="48" width="120" height="56" rx="6"/>
+  <text class="t tc tm" x="560" y="71">write()</text><text class="ts tc" x="560" y="91">응답 바이트 맡김</text>
+
+  <rect class="bx-k" x="40" y="180" width="140" height="56" rx="4"/>
+  <text class="t tc" x="110" y="203">리슨 소켓</text><text class="ts tc tm" x="110" y="222">LISTEN :3000</text>
+  <rect class="bx-k" x="200" y="180" width="140" height="56" rx="4"/>
+  <text class="t tc" x="270" y="199">accept 큐</text>
+  <rect class="bx" x="212" y="208" width="36" height="18" rx="2"/><text class="ts tc" x="230" y="221">A</text>
+  <rect class="bx" x="252" y="208" width="36" height="18" rx="2"/><text class="ts tc" x="270" y="221">B</text>
+  <rect class="bx-g" x="292" y="208" width="36" height="18" rx="2"/>
+  <path class="ln-k" d="M180,208 H198"/>
+
+  <rect class="bx-k" x="352" y="166" width="276" height="82" rx="4"/>
+  <text class="ts tk" x="362" y="182">연결 소켓 (클라이언트 A)</text>
+  <rect class="bx" x="362" y="190" width="124" height="48" rx="3"/>
+  <text class="t tc" x="424" y="209">수신 버퍼</text><text class="ts tc tm" x="424" y="227">GET / HTTP/1.1</text>
+  <rect class="bx" x="500" y="190" width="118" height="48" rx="3"/>
+  <text class="t tc" x="559" y="209">송신 버퍼</text><text class="ts tc tm" x="559" y="227">HTTP/1.1 200</text>
+
+  <path class="ln-a" d="M110,104 V178"/>
+  <path class="ln-a" d="M270,180 V106"/>
+  <path class="ln-a" d="M424,190 V106"/>
+  <path class="ln-a" d="M560,104 V188"/>
+
+  <rect class="bx-k" x="40" y="290" width="580" height="70" rx="4"/>
+  <text class="t tb tc" x="330" y="316">TCP/IP 스택</text>
+  <text class="ts tc" x="330" y="338">3-way 핸드셰이크 · 헤더 제거 · 순서 정렬 · 재전송 · ACK 전송</text>
+  <path class="ln-k" d="M270,290 V238"/>
+  <text class="ts tk" x="278" y="270">핸드셰이크 완료</text>
+  <path class="ln-k" d="M424,290 V240"/>
+  <text class="ts tk" x="432" y="270">바이트만 남김</text>
+  <path class="ln-k" d="M560,240 V288"/>
+
+  <rect class="bx-gr" x="660" y="303" width="88" height="44" rx="6"/><text class="t tc" x="704" y="330">클라이언트 A</text>
+  <path class="ln" d="M658,325 H622" style="marker-start:url(#arr)"/>
+  <text class="ts tc" x="704" y="292">패킷</text>
+</svg>
+<figcaption><b>그림 8-5.</b> 시스템 콜과 커널의 분업. 애플리케이션은 시스템 콜만 호출하고, 핸드셰이크·재전송·순서 정렬은 커널이 소켓 뒤에서 처리한다. <code>read()</code>로 받는 것은 IP·TCP 헤더가 떼어진 바이트다.</figcaption>
+</figure>
+
+<p>핸드셰이크는 애플리케이션이 <code>accept()</code>를 호출하기 전에 커널이 이미 끝내 둔다. 그래서 애플리케이션이 바빠 <code>accept()</code>가 늦어지면 완성된 연결이 accept 큐에 쌓인다. 이 큐의 크기는 <code>listen()</code>의 backlog 인자로 정하고, 큐가 가득 차면 새 연결을 받지 못한다. 거꾸로 연결이 거절될 때도 커널이 처리하므로 애플리케이션은 아무것도 모른다. 서버 로그에 흔적이 남지 않는 이유다.</p>
+
+<figure>
+<svg viewBox="0 0 760 352" role="img" aria-label="리슨 소켓 하나와 클라이언트마다 생기는 연결 소켓, 그리고 fd의 관계">
+  <rect class="band-a" x="20" y="20" width="610" height="132"/>
+  <text class="ts ta" x="32" y="38">사용자 공간</text>
+  <rect class="band-k" x="20" y="168" width="610" height="172"/>
+  <text class="ts tk" x="32" y="186">커널</text>
+  <line class="rule dash" x1="20" y1="160" x2="630" y2="160"/>
+
+  <rect class="bx-a" x="60" y="46" width="530" height="94" rx="6"/>
+  <text class="t tb" x="78" y="68">서버 프로세스 (node)</text>
+  <rect class="bx" x="80" y="82" width="150" height="44" rx="4"/>
+  <text class="t tc tm" x="155" y="100">fd 3</text><text class="ts tc" x="155" y="117">리슨 소켓</text>
+  <rect class="bx" x="250" y="82" width="150" height="44" rx="4"/>
+  <text class="t tc tm" x="325" y="100">fd 4</text><text class="ts tc" x="325" y="117">연결: 클라이언트 A</text>
+  <rect class="bx" x="420" y="82" width="150" height="44" rx="4"/>
+  <text class="t tc tm" x="495" y="100">fd 5</text><text class="ts tc" x="495" y="117">연결: 클라이언트 B</text>
+
+  <path class="ln-m" d="M155,126 V206"/>
+  <path class="ln-m" d="M325,126 V206"/>
+  <path class="ln-m" d="M495,126 V206"/>
+
+  <rect class="bx-k" x="80" y="208" width="150" height="48" rx="4"/>
+  <text class="ts tc tm" x="155" y="227">LISTEN</text><text class="ts tc tm" x="155" y="244">0.0.0.0:3000</text>
+  <rect class="bx-k" x="250" y="208" width="150" height="48" rx="4"/>
+  <text class="ts tc tm" x="325" y="227">ESTABLISHED</text><text class="ts tc" x="325" y="244">:3000 ↔ A:51234</text>
+  <rect class="bx-k" x="420" y="208" width="150" height="48" rx="4"/>
+  <text class="ts tc tm" x="495" y="227">ESTABLISHED</text><text class="ts tc" x="495" y="244">:3000 ↔ B:40112</text>
+
+  <rect class="bx-k" x="80" y="290" width="490" height="36" rx="4"/>
+  <text class="t tc" x="325" y="313">TCP/IP 스택: 주소와 포트를 보고 알맞은 소켓에 넣는다</text>
+  <path class="ln-k" d="M155,290 V258"/>
+  <path class="ln-k" d="M325,290 V258"/>
+  <path class="ln-k" d="M495,290 V258"/>
+
+  <rect class="bx-gr" x="655" y="200" width="90" height="40" rx="6"/><text class="t tc" x="700" y="225">클라이언트 A</text>
+  <rect class="bx-gr" x="655" y="262" width="90" height="40" rx="6"/><text class="t tc" x="700" y="287">클라이언트 B</text>
+  <path class="ln" d="M655,226 L572,300"/>
+  <path class="ln" d="M655,284 L572,312"/>
+</svg>
+<figcaption><b>그림 8-6.</b> 리슨 소켓과 연결 소켓. 리슨 소켓은 하나이고, <code>accept()</code>할 때마다 클라이언트별 연결 소켓과 새 fd가 생긴다.</figcaption>
+</figure>
+
+<p>리슨 소켓은 하나지만 연결 소켓은 클라이언트 수만큼 생긴다. 연결 하나가 fd 하나를 쓰므로, 동시 접속이 많은 서버는 프로세스가 열 수 있는 fd 개수 제한(<code>ulimit -n</code>)에 걸려 "too many open files" 에러를 낼 수 있다. 들어가며에서 본 메시지 중 하나가 여기서 나온다.</p>
+
+<h4>어느 주소에 bind하는가</h4>
+<p>bind할 때는 포트뿐 아니라 IP 주소도 정한다. 이 선택이 실무에서 자주 문제를 일으킨다.</p>
+<table>
+  <thead><tr><th style="width:24%">bind 주소</th><th>의미</th><th>받을 수 있는 연결</th></tr></thead>
+  <tbody>
+    <tr><td><code>127.0.0.1</code> (localhost)</td><td>루프백 인터페이스에만 묶는다</td><td>같은 호스트 안(정확히는 같은 Network 네임스페이스 안)에서 온 연결만</td></tr>
+    <tr><td><code>0.0.0.0</code></td><td>모든 인터페이스에 묶는다</td><td>어느 인터페이스로 들어온 연결이든</td></tr>
+  </tbody>
+</table>
+<div class="box warn"><span class="label">localhost에 bind한 컨테이너</span>
+<p>개발 서버를 컨테이너 안에서 띄우고 <code>docker run -p 5173:5173</code>으로 포트를 열었는데 브라우저에서 접속이 안 될 때가 있다. 서버가 localhost에만 bind했기 때문이다. 7장에서 본 것처럼 컨테이너는 자기 Network 네임스페이스를 가지므로, 컨테이너 안의 localhost는 호스트의 localhost가 아니라 컨테이너 자신의 루프백이다. 호스트에서 넘어온 연결은 컨테이너의 <code>eth0</code>으로 들어오는데, 서버는 루프백에서만 기다리고 있으니 받을 수 없다. 서버를 <code>0.0.0.0</code>에 bind하면 해결된다. Vite라면 <code>--host</code> 옵션이 이 일을 한다.</p>
+</div>
+
+<figure>
+<svg viewBox="0 0 760 300" role="img" aria-label="포트 포워딩된 연결이 컨테이너의 eth0으로 들어오지만 서버가 컨테이너 루프백에만 bind해 거절되는 모습">
+  <rect class="band-g" x="20" y="20" width="720" height="268"/>
+  <text class="ts" x="32" y="38">호스트</text>
+
+  <rect class="bx-gr" x="40" y="60" width="150" height="48" rx="6"/>
+  <text class="t tb tc" x="115" y="80">브라우저</text><text class="ts tc tm" x="115" y="98">localhost:5173</text>
+  <path class="ln" d="M115,108 V148"/>
+
+  <rect class="bx" x="40" y="150" width="230" height="56" rx="6"/>
+  <text class="t tc" x="155" y="173">포트 포워딩 <tspan class="tm">-p 5173:5173</tspan></text>
+  <text class="ts tc tm" x="155" y="193">목적지 → 172.17.0.2:5173</text>
+  <text class="ts tr" x="40" y="236">호스트의 localhost ≠ 컨테이너의 localhost</text>
+
+  <path class="ln-a" d="M270,170 H305 V102 H348"/>
+  <text class="ts te" x="300" y="140">veth</text>
+
+  <rect class="bx" x="330" y="46" width="395" height="232" rx="8"/>
+  <text class="ts tb" x="344" y="64">컨테이너 (자기 Network 네임스페이스)</text>
+
+  <rect class="bx-k" x="350" y="80" width="150" height="44" rx="4"/>
+  <text class="t tb tc tm" x="425" y="99">eth0</text><text class="ts tc tm" x="425" y="116">172.17.0.2</text>
+  <rect class="bx-k" x="350" y="180" width="150" height="44" rx="4"/>
+  <text class="t tb tc tm" x="425" y="199">lo</text><text class="ts tc" x="425" y="216">127.0.0.1 (자기 루프백)</text>
+
+  <path class="ln-r" d="M500,102 H538"/>
+  <rect class="bx-r" x="540" y="80" width="170" height="44" rx="4"/>
+  <text class="t tc tr" x="625" y="99">기다리는 소켓 없음</text><text class="ts tc" x="625" y="116">커널이 RST로 거절</text>
+
+  <path class="ln-m" d="M500,202 H538"/>
+  <rect class="bx-a" x="540" y="180" width="170" height="44" rx="4"/>
+  <text class="t tc" x="625" y="199">vite 서버 소켓</text><text class="ts tc tm" x="625" y="216">LISTEN 127.0.0.1:5173</text>
+
+  <text class="ts tg" x="344" y="258">해결: 0.0.0.0:5173에 bind하면 eth0으로 온 연결도 이 소켓이 받는다</text>
+</svg>
+<figcaption><b>그림 8-7.</b> localhost에 bind한 컨테이너. 포워딩된 연결은 컨테이너의 <code>eth0</code>으로 들어오는데, 서버는 컨테이너 자신의 루프백에서만 기다리므로 커널이 거절한다.</figcaption>
+</figure>
+
+<p>실습 환경에서 직접 확인해 보자. <code>nc</code>(netcat)는 소켓을 열어 데이터를 주고받는 도구다. 아래 명령은 8080번 포트에서 연결을 기다리다가, 연결이 들어오면 미리 준비한 HTTP 응답을 돌려준다.</p>
+<pre><code><span class="pr"># </span>printf 'HTTP/1.1 200 OK\r\nContent-Length: 6\r\n\r\nhello\n' | nc -l 8080 &amp;
+<span class="pr"># </span>ss -tlnp
+State   Recv-Q  Send-Q  Local Address:Port  Peer Address:Port  Process
+LISTEN  0       1       0.0.0.0:8080        0.0.0.0:*
+        users:(("nc",pid=215,fd=3))
+<span class="cm"># -t TCP, -l 리슨 중인 소켓만, -n 이름 대신 숫자로, -p 소켓을 가진 프로세스 표시</span></code></pre>
+<p><code>nc</code> 프로세스가 0.0.0.0의 8080번 포트에서 <code>LISTEN</code> 상태로 기다리고 있고, 리슨 소켓이 fd 3번이라는 것을 볼 수 있다. 0·1·2번은 표준 입출력이 쓰고 있으니 3번이 처음 비어 있는 번호다(4장 확인 문제 14번).</p>
+
+<h3>8.7 7계층: HTTP는 TCP 연결 위를 오가는 메시지다</h3>
+<p>7계층 프로토콜은 애플리케이션이 주고받는 메시지의 형식과 의미를 정한다. 웹의 <b>HTTP</b>는 "어떤 리소스에 무엇을 하고 싶다"는 요청과 그 결과인 응답을 정의한다. 프론트엔드에서 매일 다루는 메서드, 상태 코드, 헤더, 본문이 모두 7계층의 내용이다.</p>
+<dl class="def">
+  <div><dt>HTTP<span class="en">Hypertext Transfer Protocol</span></dt><dd>클라이언트가 리소스에 대한 요청 메시지를 보내고 서버가 응답 메시지를 돌려주는 7계층 프로토콜.</dd></div>
+</dl>
+<p>HTTP/1.1 메시지는 사람이 읽을 수 있는 텍스트다. 앞에서 띄운 <code>nc</code>에 <code>curl</code>로 요청을 보내 보자. <code>-v</code> 옵션을 주면 curl이 주고받은 내용을 보여 준다.</p>
+<pre><code><span class="pr"># </span>curl -v http://127.0.0.1:8080/hello
+*   Trying 127.0.0.1:8080...
+* Connected to 127.0.0.1 (127.0.0.1) port 8080
+&gt; GET /hello HTTP/1.1
+&gt; Host: 127.0.0.1:8080
+&gt; User-Agent: curl/8.5.0
+&gt; Accept: */*
+&gt;
+&lt; HTTP/1.1 200 OK
+&lt; Content-Length: 6
+&lt;
+hello
+* Connection #0 to host 127.0.0.1 left intact</code></pre>
+<p>이 출력은 계층별로 나눠 읽을 수 있다. <code>Trying</code>과 <code>Connected</code> 줄은 4계층이다. curl이 <code>connect()</code>를 호출했고, 양쪽 커널이 핸드셰이크를 마쳐 TCP 연결이 생겼다. <code>&gt;</code>로 시작하는 줄은 curl이 그 연결에 쓴 HTTP 요청이고, <code>&lt;</code>로 시작하는 줄은 받은 응답이다. 둘 다 첫 줄(요청 줄 또는 상태 줄), 헤더, 빈 줄, 본문 순서로 되어 있다. 백그라운드의 <code>nc</code>도 받은 요청을 화면에 그대로 출력한다. 커널과 TCP에게 이 요청은 바이트의 나열일 뿐이다. 이것을 GET 요청으로 해석하고 Host 헤더를 읽는 일은 양쪽 애플리케이션, 곧 curl과 (실제 서비스라면) 웹 서버 프로그램이 한다.</p>
+<p>HTTPS에서는 한 단계가 더 있다. TCP 연결이 생기면 먼저 <b>TLS</b>가 서버의 신원을 인증서로 확인하고 암호화 키를 정한다. 그 뒤로는 HTTP 메시지가 암호화되어 오간다. TLS를 OSI의 몇 계층으로 볼지는 의견이 갈리지만, "TCP 위, HTTP 아래"로 기억하면 충분하다. 여기서 중요한 결과는, 암호화를 풀기 전에는 중간 장비가 HTTP의 경로, 헤더, 본문을 볼 수 없다는 것이다. 다음 절의 L4와 L7 구분이 여기서 갈린다.</p>
+<dl class="def">
+  <div><dt>TLS<span class="en">Transport Layer Security</span></dt><dd>신뢰할 수 있는 전송 연결(주로 TCP) 위에서 인증서로 상대의 신원을 확인하고 주고받는 데이터를 암호화하는 프로토콜. HTTPS는 TLS 위의 HTTP다.</dd></div>
+</dl>
+<p>HTTP/2와 HTTP/3는 메시지를 텍스트 대신 이진 형식으로 보내고 연결 하나에서 여러 요청을 동시에 처리한다. 하지만 메서드, 상태 코드, 헤더라는 HTTP의 의미는 그대로다. 버전별 차이는 1부에서 다룬다.</p>
+
+<h3>8.8 L4와 L7: 장비는 어디까지 읽는가</h3>
+<p>서버 앞에는 흔히 요청을 여러 서버에 나눠 주는 <b>로드밸런서</b>나, 요청을 대신 받아 전달하는 <b>프록시</b>가 있다. 이런 장비를 L4와 L7로 나누는 기준은 데이터를 몇 계층까지 열어 보고 판단하느냐다.</p>
+<dl class="def">
+  <div><dt>로드밸런서<span class="en">load balancer</span></dt><dd>들어오는 연결이나 요청을 여러 서버에 나누어 전달하는 장치 또는 소프트웨어.</dd></div>
+  <div><dt>프록시<span class="en">proxy</span></dt><dd>클라이언트와 서버 사이에서 클라이언트의 연결을 받고, 서버와 별도의 연결을 맺어 요청과 응답을 중계하는 서버.</dd></div>
+</dl>
+<p><b>L4 로드밸런서</b>는 IP 주소와 포트까지만 본다. "443번 포트로 온 연결은 서버 1, 2, 3에 번갈아 보낸다" 같은 판단만 할 수 있다. 연결 안에 어떤 HTTP 요청이 들었는지는 열어 보지 않으므로, 내용이 TLS로 암호화되어 있어도 상관없다. 장비에 따라 패킷의 주소만 바꿔 넘기기도 하고 TCP 연결을 새로 맺기도 하지만, 어느 쪽이든 7계층의 내용은 판단에 쓰지 않는다.</p>
+<p><b>L7 로드밸런서</b>(L7 프록시)는 클라이언트의 TCP 연결을 직접 받고, TLS를 풀고, HTTP 메시지를 해석한다. 그래서 Host 헤더, URL 경로, 쿠키, 그 밖의 헤더를 보고 판단할 수 있다. <code>/api/</code>로 시작하는 요청은 API 서버로, 나머지는 프론트엔드 서버로 보내는 식이다. 판단을 마치면 백엔드 서버로 가는 TCP 연결을 따로 맺어 요청을 전달한다. 연결이 두 개라는 점이 핵심이다.</p>
+
+<figure>
+<svg viewBox="0 0 760 330" role="img" aria-label="L4 로드밸런서와 L7 프록시가 요청을 넘기는 방식 비교">
+  <text class="t tb" x="20" y="26">(가) L4 로드밸런서</text>
+  <rect class="bx-a" x="20" y="62" width="110" height="46" rx="6"/><text class="t tc" x="75" y="90">클라이언트</text>
+  <rect class="bx-g" x="290" y="40" width="180" height="90" rx="6"/>
+  <text class="t tb tc" x="380" y="66">L4 로드밸런서</text>
+  <text class="ts tc" x="380" y="88">보는 것: IP · 포트</text>
+  <text class="ts tc" x="380" y="106">HTTP 내용은 열지 않는다</text>
+  <rect class="bx-gr" x="630" y="40" width="110" height="36" rx="6"/><text class="t tc" x="685" y="63">서버 1</text>
+  <rect class="bx-gr" x="630" y="94" width="110" height="36" rx="6"/><text class="t tc" x="685" y="117">서버 2</text>
+  <path class="ln" d="M130,85 H288"/>
+  <text class="ts tc" x="210" y="77">TCP (내용은 암호문)</text>
+  <path class="ln" d="M470,74 L628,58"/>
+  <path class="ln" d="M470,96 L628,112"/>
+  <text class="ts tc" x="550" y="89">연결을 넘긴다</text>
+
+  <text class="t tb" x="20" y="166">(나) L7 프록시</text>
+  <rect class="bx-a" x="20" y="212" width="110" height="46" rx="6"/><text class="t tc" x="75" y="240">클라이언트</text>
+  <rect class="bx-a" x="290" y="180" width="180" height="110" rx="6"/>
+  <text class="t tb tc" x="380" y="206">L7 프록시</text>
+  <text class="ts tc" x="380" y="226">(Envoy, nginx 등)</text>
+  <text class="ts tc" x="380" y="250">TLS를 풀고 HTTP를 읽는다</text>
+  <text class="ts tc" x="380" y="268">Host · 경로 · 헤더로 판단</text>
+  <rect class="bx-gr" x="630" y="180" width="110" height="36" rx="6"/><text class="t tc" x="685" y="203">API 서버</text>
+  <rect class="bx-gr" x="630" y="254" width="110" height="36" rx="6"/><text class="t tc" x="685" y="277">웹 서버</text>
+  <path class="ln" d="M130,235 H288"/>
+  <text class="ts tc" x="210" y="227">연결 ①</text>
+  <path class="ln-a" d="M470,214 L628,198"/>
+  <text class="ts tc ta" x="550" y="196">/api/* → 연결 ②</text>
+  <path class="ln-a" d="M470,256 L628,272"/>
+  <text class="ts tc ta" x="550" y="283">그 외 → 연결 ②</text>
+
+  <text class="ts" x="20" y="318">L7 프록시는 연결을 두 번 맺는다: ① 클라이언트와 프록시 사이, ② 프록시와 서버 사이.</text>
+</svg>
+<figcaption><b>그림 8-8.</b> L4와 L7의 차이. L4는 주소와 포트만 보고 연결을 넘기고, L7은 HTTP 메시지를 읽어 경로별로 다른 서버에 보낸다.</figcaption>
+</figure>
+
+<table>
+  <thead><tr><th style="width:18%"></th><th>L4</th><th>L7</th></tr></thead>
+  <tbody>
+    <tr><td>판단 근거</td><td>IP 주소, 포트</td><td>그에 더해 Host, URL 경로, 헤더, 쿠키</td></tr>
+    <tr><td>TLS</td><td>풀지 않는다</td><td>풀어서 읽는다(TLS 종료)</td></tr>
+    <tr><td>연결</td><td>연결의 내용을 그대로 서버로 넘긴다</td><td>클라이언트–프록시, 프록시–서버의 두 연결</td></tr>
+    <tr><td>할 수 있는 일</td><td>연결 단위 분산</td><td>경로별 라우팅, 재시도, 헤더 추가, 인증 확인</td></tr>
+    <tr><td>예</td><td>쿠버네티스 Service(kube-proxy), 클라우드 NLB</td><td>Envoy, nginx, 클라우드 ALB, 쿠버네티스 Gateway API</td></tr>
+  </tbody>
+</table>
+<p>연결이 둘로 나뉘는 L7 구조는 백엔드에서 몇 가지 현상으로 드러난다.</p>
+<ul>
+  <li>서버가 보는 상대 IP는 클라이언트가 아니라 프록시의 IP다. 그래서 L7 프록시는 원래 클라이언트 IP를 <code>X-Forwarded-For</code> 같은 헤더에 적어 넘기고, 서버는 그 헤더를 읽는다.</li>
+  <li><code>502 Bad Gateway</code>와 <code>504 Gateway Timeout</code>은 대개 애플리케이션이 아니라 프록시가 만든 응답이다. 502는 프록시가 백엔드에 연결하지 못했거나 잘못된 응답을 받았을 때, 504는 백엔드가 정해진 시간 안에 응답하지 않았을 때 나온다. 화면에서 이 코드를 봤는데 서버 로그에는 아무 기록이 없는 일이 생기는 이유다.</li>
+  <li>타임아웃이 구간마다 따로 있다. 클라이언트–프록시 구간과 프록시–서버 구간 중 짧게 설정된 쪽에서 먼저 끊긴다.</li>
+</ul>
+<div class="box link"><span class="label">이미 아는 것과 연결하기</span>
+<p>4부에서 볼 쿠버네티스에도 이 두 층이 그대로 있다. Service는 IP와 포트를 기준으로 파드에 연결을 나눠 주는 L4 장치이고, Gateway API와 그 구현인 Envoy는 호스트 이름과 경로를 기준으로 요청을 나누는 L7 프록시다. envector-cloud에서 브라우저의 요청이 console-api에 닿기까지의 경로에도 Envoy가 있다.</p>
+</div>
+
+<h3>8.9 0부를 네트워크로 다시 보기</h3>
+<p>이 장의 내용도 앞 장들과 이어져 있다.</p>
+<table>
+  <thead><tr><th>장</th><th>개념</th><th>네트워크에서 나타나는 모습</th></tr></thead>
+  <tbody>
+    <tr><td>1장</td><td>커널, 시스템 콜</td><td>2~4계층은 커널의 네트워크 스택이 처리하고, 애플리케이션은 소켓 시스템 콜로 요청한다</td></tr>
+    <tr><td>2장</td><td>프로세스</td><td>포트는 결국 프로세스가 가진 소켓을 가리킨다. 프로세스가 끝나면 그 소켓도 닫힌다</td></tr>
+    <tr><td>4장</td><td>fd, 모든 것은 파일</td><td>소켓은 fd다. 연결마다 fd가 하나씩 생기고, <code>EADDRINUSE</code>와 too many open files가 여기서 나온다</td></tr>
+    <tr><td>5장</td><td>특권 포트, capability</td><td>1024 미만 포트에 bind하려면 <code>CAP_NET_BIND_SERVICE</code>가 필요하다</td></tr>
+    <tr><td>7장</td><td>Network 네임스페이스</td><td>컨테이너마다 자기 네트워크 스택(IP, 포트, 라우팅 테이블, 루프백)이 있다. 컨테이너의 localhost는 그 컨테이너 자신이다</td></tr>
+  </tbody>
+</table>
+
+<div class="summary">
+  <h4>정리</h4>
+  <ul>
+    <li>네트워크 기능은 계층으로 나뉘고, 각 계층은 아래 계층의 기능을 이용해 위 계층에 기능을 제공한다. 보낼 때는 계층마다 헤더를 붙이고(캡슐화), 받을 때는 떼어 낸다.</li>
+    <li>OSI 7계층은 공용어이고, 실제 인터넷은 TCP/IP 4계층으로 동작한다. 4계층 이하는 커널이, 7계층은 애플리케이션이 처리하며, 그 경계에 소켓이 있다.</li>
+    <li>3계층 IP는 IP 주소로 호스트까지 전달하되 결과를 보장하지 않는다. 라우터를 지날 때 MAC 주소는 바뀌고 IP 주소는 그대로다.</li>
+    <li>4계층은 포트로 프로세스까지 전달한다. TCP는 연결을 맺고 전달과 순서를 보장하는 바이트 스트림이고, UDP는 보장 없이 지연이 적은 데이터그램이다.</li>
+    <li>7계층 HTTP는 TCP 연결 위를 오가는 메시지다. L4 장비는 IP와 포트만 보고, L7 장비는 TLS를 풀고 HTTP를 읽어 판단하며 연결을 두 번 맺는다.</li>
+  </ul>
+</div>
+
+<div class="quiz">
+  <h4>확인 문제</h4>
+  <ol start="31">
+    <li>OSI 7계층 중 1계층, 2계층, 3·4계층, 7계층은 각각 누가 처리하는가? 애플리케이션과 커널의 경계는 어디인가?</li>
+    <li>NAT가 없는 네트워크에서 패킷이 라우터 세 개를 지나 서버에 도착했다. 출발할 때와 도착할 때를 비교하면 IP 헤더의 출발지·목적지 주소와 이더넷 헤더의 MAC 주소는 각각 어떻게 되어 있는가?</li>
+    <li>한 서버에서 nginx와 node가 함께 돌고 있다. 도착한 데이터를 둘 중 누구에게 줄지 커널은 무엇을 보고 정하는가?</li>
+    <li>컨테이너 안에서 개발 서버를 띄우고 <code>docker run -p 5173:5173</code>으로 포트를 열었는데 브라우저에서 접속이 안 된다. 서버 로그에는 <code>Local: http://localhost:5173</code>이 찍혀 있다. 원인과 해결 방법은?</li>
+    <li><code>/api/</code>로 시작하는 요청은 API 서버로, 나머지는 웹 서버로 보내야 한다. L4 로드밸런서로 할 수 있는가? 이유는?</li>
+  </ol>
+</div>
+
+<!-- ============================================================ -->
 <h2 id="appA"><span class="num">부록 A</span>확인 문제 해답</h2>
 
 <h4>1장</h4>
@@ -2030,6 +2711,15 @@ CMD ["node", "server.js"]</code></pre>
   <li>CPU 한도: 스로틀링으로 응답이 느려지지만 프로세스는 살아 있다. 메모리 한도: OOM Killer에 의해 종료되고(137, <code>OOMKilled</code>) 재시작된다.</li>
   <li>애플리케이션이 PID 1인데 <code>SIGTERM</code> 핸들러가 없어서 시그널을 무시하는 경우, 그리고 셸 형식 <code>CMD</code> 때문에 <code>sh</code>가 PID 1이 되어 시그널을 애플리케이션에 전달하지 않는 경우다. 두 경우 모두 유예 시간 30초가 끝난 뒤 <code>SIGKILL</code>로 종료된다.</li>
   <li>파일이 컨테이너의 쓰기 레이어에 저장되었기 때문이다. 재시작하면 새 컨테이너가 이미지에서 다시 만들어지고 쓰기 레이어는 버려진다. 남겨야 할 파일은 볼륨이나 외부 저장소(오브젝트 스토리지 등)에 저장해야 한다.</li>
+</ol>
+
+<h4>8장</h4>
+<ol start="31">
+  <li>1계층은 네트워크 카드와 케이블 같은 하드웨어, 2계층은 네트워크 카드와 커널의 드라이버, 3·4계층(IP, TCP·UDP)은 커널의 네트워크 스택, 7계층은 사용자 공간의 애플리케이션이 처리한다. 경계는 소켓 시스템 콜이다.</li>
+  <li>IP 헤더의 출발지와 목적지 주소는 출발할 때와 같다(TTL만 3 줄어 있다). MAC 주소는 구간마다 새로 쓰이므로, 도착했을 때는 마지막 라우터의 MAC 주소에서 서버의 MAC 주소로 가는 것으로 바뀌어 있다.</li>
+  <li>TCP·UDP 헤더의 목적지 포트다. 커널은 그 포트에 묶인 소켓을 찾아 데이터를 넣고, 그 소켓을 가진 프로세스가 읽는다. 이미 맺어진 TCP 연결이라면 출발지 IP·포트까지 포함한 다섯 값으로 연결 소켓을 찾는다.</li>
+  <li>서버가 127.0.0.1(localhost)에만 bind했다. 컨테이너의 localhost는 컨테이너 자신의 Network 네임스페이스 안의 루프백이고, 호스트에서 넘어온 연결은 컨테이너의 <code>eth0</code>으로 들어오므로 받을 수 없다. 서버를 <code>0.0.0.0</code>에 bind한다(Vite라면 <code>--host</code>).</li>
+  <li>할 수 없다. 경로는 HTTP 메시지 안, 곧 7계층에 있는데 L4 로드밸런서는 IP와 포트까지만 본다. HTTPS라면 경로가 암호화되어 있어 더욱 볼 수 없다. TLS를 풀고 HTTP를 읽는 L7 로드밸런서나 프록시가 필요하다.</li>
 </ol>
 
 <!-- ============================================================ -->
@@ -2157,6 +2847,30 @@ CMD ["node", "server.js"]</code></pre>
     <tr><td><b>볼륨</b><br><span class="en">volume</span></td><td>컨테이너의 수명과 무관하게 데이터가 유지되도록, 컨테이너 밖의 저장소를 컨테이너 파일 시스템의 특정 경로에 마운트한 것.</td><td>7</td></tr>
     <tr><td><b>셸 형식</b><br><span class="en">shell form</span></td><td>Dockerfile의 <code>CMD</code>, <code>ENTRYPOINT</code>를 문자열로 적는 방식. <code>/bin/sh -c</code>를 거쳐 실행되므로 셸이 PID 1이 된다.</td><td>7</td></tr>
     <tr><td><b>exec 형식</b><br><span class="en">exec form</span></td><td>Dockerfile의 <code>CMD</code>, <code>ENTRYPOINT</code>를 JSON 배열로 적는 방식. 셸을 거치지 않고 지정한 프로그램을 직접 실행한다.</td><td>7</td></tr>
+    <tr><td><b>프로토콜</b><br><span class="en">protocol</span></td><td>통신하는 양쪽이 지키기로 정한 규칙. 주고받는 메시지의 형식과 순서, 각 메시지를 받았을 때의 동작을 정한다.</td><td>8</td></tr>
+    <tr><td><b>OSI 모형</b><br><span class="en">OSI reference model</span></td><td>국제표준화기구(ISO)가 정한 네트워크 통신의 참조 모형. 통신 기능을 물리(Physical), 데이터 링크(Data Link), 네트워크(Network), 전송(Transport), 세션(Session), 표현(Presentation), 응용(Application)의 7계층으로 나눈다.</td><td>8</td></tr>
+    <tr><td><b>TCP/IP 모형</b><br><span class="en">TCP/IP model</span></td><td>인터넷에서 실제로 쓰는 프로토콜 묶음(TCP/IP)을 기준으로 통신 기능을 링크(Link), 인터넷(Internet), 전송(Transport), 응용(Application)의 4계층으로 나눈 모형.</td><td>8</td></tr>
+    <tr><td><b>MAC 주소</b><br><span class="en">MAC address</span></td><td>네트워크 인터페이스 장치마다 부여되는 48비트 주소. 2계층에서 같은 네트워크 안의 송신 장치와 수신 장치를 가리킨다.</td><td>8</td></tr>
+    <tr><td><b>네트워크 스택</b><br><span class="en">network stack</span></td><td>운영체제 커널 안에서 2~4계층 프로토콜(이더넷, IP, TCP, UDP 등)을 처리하는 코드의 묶음. 프로토콜 스택이라고도 한다.</td><td>8</td></tr>
+    <tr><td><b>캡슐화</b><br><span class="en">encapsulation</span></td><td>데이터를 아래 계층으로 내려보낼 때 각 계층이 위 계층의 데이터 전체를 내용물로 삼아 자기 헤더를 붙이는 과정. 받는 쪽은 역순으로 헤더를 떼어 낸다.</td><td>8</td></tr>
+    <tr><td><b>헤더</b><br><span class="en">header</span></td><td>계층별 데이터 단위의 앞부분에 붙어, 그 계층의 처리에 필요한 주소, 길이, 제어 정보를 담는 영역.</td><td>8</td></tr>
+    <tr><td><b>페이로드</b><br><span class="en">payload</span></td><td>계층별 데이터 단위에서 헤더(와 트레일러)를 뺀 나머지. 그 계층이 실어 나르는 내용물이다.</td><td>8</td></tr>
+    <tr><td><b>세그먼트</b><br><span class="en">segment</span></td><td>TCP가 다루는 데이터 단위. TCP 헤더와 페이로드로 이루어진다.</td><td>8</td></tr>
+    <tr><td><b>패킷</b><br><span class="en">packet</span></td><td>IP가 다루는 데이터 단위. IP 헤더와 페이로드로 이루어진다. 일상에서는 네트워크로 오가는 데이터 덩어리를 두루 가리키기도 한다.</td><td>8</td></tr>
+    <tr><td><b>프레임</b><br><span class="en">frame</span></td><td>2계층(이더넷 등)이 다루는 데이터 단위. 2계층 헤더, 페이로드, 오류 검출용 트레일러로 이루어진다.</td><td>8</td></tr>
+    <tr><td><b>IP</b><br><span class="en">Internet Protocol</span></td><td>인터넷의 3계층 프로토콜. 출발지와 목적지 IP 주소를 적은 패킷을 여러 네트워크를 거쳐 목적지 호스트까지 전달하며, 전달 여부와 순서는 보장하지 않는다.</td><td>8</td></tr>
+    <tr><td><b>IP 주소</b><br><span class="en">IP address</span></td><td>IP 네트워크에서 호스트의 네트워크 인터페이스를 가리키는 주소. IPv4는 32비트, IPv6는 128비트다.</td><td>8</td></tr>
+    <tr><td><b>라우터</b><br><span class="en">router</span></td><td>둘 이상의 네트워크에 연결되어, 받은 패킷의 목적지 IP 주소에 따라 다음으로 보낼 곳을 골라 전달하는 3계층 장치.</td><td>8</td></tr>
+    <tr><td><b>라우팅 테이블</b><br><span class="en">routing table</span></td><td>목적지 네트워크마다 패킷을 내보낼 인터페이스와 다음 장비(게이트웨이)를 적어 둔 표. 라우터뿐 아니라 일반 호스트도 가진다.</td><td>8</td></tr>
+    <tr><td><b>루프백</b><br><span class="en">loopback</span></td><td>보낸 패킷을 실제 네트워크로 내보내지 않고 같은 호스트 안으로 되돌리는 가상 네트워크 인터페이스. IPv4 주소는 127.0.0.1이다.</td><td>8</td></tr>
+    <tr><td><b>임시 포트</b><br><span class="en">ephemeral port</span></td><td>클라이언트가 연결을 시작할 때 커널이 정해진 범위에서 자동으로 골라 붙이는 출발지 포트 번호.</td><td>8</td></tr>
+    <tr><td><b>TCP</b><br><span class="en">Transmission Control Protocol</span></td><td>연결을 맺은 두 끝점 사이에서 바이트 스트림을 빠짐없이 순서대로 전달하는 4계층 프로토콜. 순번, 확인 응답, 재전송으로 이를 보장한다.</td><td>8</td></tr>
+    <tr><td><b>3-way 핸드셰이크</b><br><span class="en">three-way handshake</span></td><td>TCP 연결을 맺기 위해 SYN, SYN+ACK, ACK 세 세그먼트를 주고받아 양쪽의 시작 순번을 맞추는 절차.</td><td>8</td></tr>
+    <tr><td><b>UDP</b><br><span class="en">User Datagram Protocol</span></td><td>연결을 맺지 않고 데이터그램 단위로 데이터를 보내는 4계층 프로토콜. 포트로 프로세스를 구분할 뿐 전달 여부와 순서는 보장하지 않는다.</td><td>8</td></tr>
+    <tr><td><b>HTTP</b><br><span class="en">Hypertext Transfer Protocol</span></td><td>클라이언트가 리소스에 대한 요청 메시지를 보내고 서버가 응답 메시지를 돌려주는 7계층 프로토콜.</td><td>8</td></tr>
+    <tr><td><b>TLS</b><br><span class="en">Transport Layer Security</span></td><td>신뢰할 수 있는 전송 연결(주로 TCP) 위에서 인증서로 상대의 신원을 확인하고 주고받는 데이터를 암호화하는 프로토콜. HTTPS는 TLS 위의 HTTP다.</td><td>8</td></tr>
+    <tr><td><b>로드밸런서</b><br><span class="en">load balancer</span></td><td>들어오는 연결이나 요청을 여러 서버에 나누어 전달하는 장치 또는 소프트웨어.</td><td>8</td></tr>
+    <tr><td><b>프록시</b><br><span class="en">proxy</span></td><td>클라이언트와 서버 사이에서 클라이언트의 연결을 받고, 서버와 별도의 연결을 맺어 요청과 응답을 중계하는 서버.</td><td>8</td></tr>
   </tbody>
 </table>
 
